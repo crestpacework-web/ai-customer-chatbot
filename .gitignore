@@ -1,0 +1,12 @@
+# VS Code
+.vscode/
+
+# Environment variables
+backend/.env
+
+# Node.js dependencies
+backend/node_modules/
+
+# Optional (recommended)
+backend/npm-debug.log*
+backend/*.log
